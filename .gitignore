@@ -1,0 +1,9 @@
+bin/
+models/
+logs/
+firmware/
+__pycache__/
+*.pyc
+.venv/
+.env
+.bielik_gui.pid
